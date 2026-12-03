@@ -42,3 +42,6 @@ next-env.d.ts
 
 # Backups locais
 /backup-*/
+
+# Local Netlify folder
+.netlify

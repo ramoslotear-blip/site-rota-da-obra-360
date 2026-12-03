@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 
 const whatsapp = "https://wa.me/5531982369447";
 
@@ -134,6 +134,11 @@ export default function DiagnosticoPage() {
   const [respostas, setRespostas] = useState<Record<number, number>>({});
   const [etapa, setEtapa] = useState(0);
   const [concluido, setConcluido] = useState(false);
+  const [nome, setNome] = useState("");
+  const [telefone, setTelefone] = useState("");
+  const [consentimento, setConsentimento] = useState(false);
+  const [salvandoLead, setSalvandoLead] = useState(false);
+  const [statusLead, setStatusLead] = useState("");
 
   const total = perguntas.length;
   const respondidas = Object.keys(respostas).length;
@@ -148,6 +153,54 @@ export default function DiagnosticoPage() {
     if (respondidas === total) setConcluido(true);
   };
 
+
+  const registrarLead = async (evento: FormEvent<HTMLFormElement>) => {
+    evento.preventDefault();
+
+    if (!consentimento) {
+      setStatusLead("É necessário autorizar o registro para continuar.");
+      return;
+    }
+
+    setSalvandoLead(true);
+    setStatusLead("");
+
+    try {
+      const resposta = await fetch("/api/leads", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          nome,
+          whatsapp: telefone,
+          consentimento: true,
+          area: perguntas[10].opcoes[respostas[10]],
+          interesse: perguntas[11].opcoes[respostas[11]],
+          pontos,
+          nivel,
+          classificacao,
+          respostas: Object.fromEntries(
+            Object.entries(respostas).filter(([indice]) => indice !== "5")
+          ),
+        }),
+      });
+
+      const resultado = await resposta.json();
+
+      if (!resposta.ok || resultado.ok !== true) {
+        throw new Error(resultado.mensagem || "Não foi possível registrar seus dados.");
+      }
+
+      setStatusLead("Cadastro registrado com sucesso. Obrigado!");
+    } catch (erro) {
+      setStatusLead(
+        erro instanceof Error
+          ? erro.message
+          : "Não foi possível registrar seus dados. Tente novamente."
+      );
+    } finally {
+      setSalvandoLead(false);
+    }
+  };
   const gates = [0, 7, 8, 9].every((indice) => (respostas[indice] ?? 0) >= 2);
 
   let nivel = 1;
@@ -286,7 +339,63 @@ export default function DiagnosticoPage() {
               )}
             </div>
 
-            <a
+                        <form className="quiz-lead-form" onSubmit={registrarLead}>
+              <h3>Deseja receber um contato sobre seu diagnóstico?</h3>
+              <p>O registro é opcional. Seus dados serão utilizados para dar continuidade a esta conversa.</p>
+
+              <label>
+                Nome
+                <input
+                  type="text"
+                  value={nome}
+                  onChange={(evento) => setNome(evento.target.value)}
+                  placeholder="Seu nome"
+                  autoComplete="name"
+                  required
+                  minLength={2}
+                />
+              </label>
+
+              <label>
+                WhatsApp
+                <input
+                  type="tel"
+                  value={telefone}
+                  onChange={(evento) => setTelefone(evento.target.value)}
+                  placeholder="(31) 99999-9999"
+                  autoComplete="tel"
+                  required
+                />
+              </label>
+
+              <label className="quiz-consent">
+                <input
+                  type="checkbox"
+                  checked={consentimento}
+                  onChange={(evento) => setConsentimento(evento.target.checked)}
+                />
+                <span>Autorizo o registro dos meus dados para contato sobre a ROTA DA OBRA 360°.</span>
+              </label>
+
+              <button
+                type="submit"
+                className="quiz-lead-submit"
+                disabled={!consentimento || salvandoLead}
+              >
+                {salvandoLead ? "Registrando..." : "Autorizar e registrar meus dados"}
+              </button>
+
+              {statusLead && (
+                <p className="quiz-lead-status" role="status">
+                  {statusLead}
+                </p>
+              )}
+
+              <p className="quiz-lead-privacy">
+                Seus dados não serão registrados se você não autorizar. Você também pode seguir diretamente pelo WhatsApp.
+              </p>
+            </form>
+<a
               className="quiz-contact"
               href={`${whatsapp}?text=${mensagem}`}
               target="_blank"
@@ -302,6 +411,10 @@ export default function DiagnosticoPage() {
                 setRespostas({});
                 setEtapa(0);
                 setConcluido(false);
+                setNome("");
+                setTelefone("");
+                setConsentimento(false);
+                setStatusLead("");
               }}
             >
               Refazer diagnóstico

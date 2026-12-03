@@ -1,4 +1,4 @@
-﻿const whatsapp = "https://wa.me/5531982369447?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Diagn%C3%B3stico%20360%C2%B0%20da%20ROTA%20DA%20OBRA.";
+const whatsapp = "https://wa.me/5531982369447?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Diagn%C3%B3stico%20360%C2%B0%20da%20ROTA%20DA%20OBRA.";
 
 const pilares = [
   {
@@ -195,9 +195,8 @@ export default function Home() {
           <span className="logo-name">ROTA DA OBRA<small>GESTÃO E INTELIGÊNCIA</small></span>
         </a>
         <p>© 2026 ROTA DA OBRA 360° · Gestão estratégica na construção civil.</p>
+        <a className="footer-instagram" href="https://www.instagram.com/obravertice360/" target="_blank" rel="noopener noreferrer">Instagram: @obravertice360 ↗</a>
       </footer>
     </main>
   );
 }
-
-

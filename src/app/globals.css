@@ -1,4 +1,4 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
 :root {
   --navy: #101f32;
@@ -595,4 +595,108 @@ a { text-decoration: none; }
   .quiz-previous {
     flex: 1;
   }
+}
+
+/* Formulário opcional de registro de leads */
+.quiz-lead-form {
+  margin: 28px 0;
+  padding: 22px;
+  border: 1px solid #e1e8e4;
+  border-radius: 12px;
+  background: #fbfcfb;
+  text-align: left;
+}
+
+.quiz-lead-form h3 {
+  margin: 0 0 8px;
+  color: #173b3b;
+  font-size: 18px;
+}
+
+.quiz-lead-form > p {
+  color: #687771;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.quiz-lead-form > label:not(.quiz-consent) {
+  display: block;
+  margin-top: 16px;
+  color: #344b44;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.quiz-lead-form input[type="text"],
+.quiz-lead-form input[type="tel"] {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 7px;
+  padding: 10px 12px;
+  border: 1px solid #d6dfda;
+  border-radius: 7px;
+  background: #fff;
+  color: #243b34;
+  font: inherit;
+  font-size: 14px;
+}
+
+.quiz-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 18px 0;
+  color: #52635e;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.quiz-consent input {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  accent-color: #173b3b;
+}
+
+.quiz-lead-submit {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #173b3b;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.quiz-lead-submit:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.quiz-lead-status {
+  margin: 12px 0 0;
+  color: #245d43 !important;
+  font-weight: 700;
+}
+
+.quiz-lead-privacy {
+  margin: 12px 0 0;
+  font-size: 11px !important;
+}
+
+.footer-instagram {
+  display: inline-block;
+  margin-top: 12px;
+  color: inherit;
+  opacity: 0.85;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.footer-instagram:hover {
+  opacity: 1;
 }
