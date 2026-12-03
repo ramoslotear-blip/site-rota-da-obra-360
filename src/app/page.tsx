@@ -164,9 +164,28 @@ export default function Home() {
 
       <section className="contact" id="contato">
         <span className="eyebrow">SEU PRÓXIMO PASSO</span>
-        <h2>Chegou a hora de deixar de apenas executar obras e começar a <em>gerenciar resultados.</em></h2>
-        <p>Converse conosco e descubra como funciona o Diagnóstico 360° e quais pontos precisam evoluir na gestão do seu negócio.</p>
-        <a className="button-primary" href={whatsapp} target="_blank" rel="noopener noreferrer">FALAR PELO WHATSAPP <span>→</span></a>
+        <h2>Sua obra precisa de mais do que experiência. <em>Precisa de direção.</em></h2>
+        <p>Solicite uma conversa estratégica e descubra como o Diagnóstico 360° pode ajudar você a identificar os pontos que precisam evoluir na gestão do seu negócio.</p>
+
+        <div className="contact-points">
+          <div>
+            <strong>EMPRESA</strong>
+            <span>Estrutura, organização e saúde financeira.</span>
+          </div>
+          <div>
+            <strong>OPERAÇÃO</strong>
+            <span>Orçamentos, planejamento, execução e controle.</span>
+          </div>
+          <div>
+            <strong>EMPREENDEDOR</strong>
+            <span>Sobrecarga, clareza nas decisões e bem-estar.</span>
+          </div>
+        </div>
+
+        <p className="contact-outcome">Ao final, você terá uma visão mais clara dos principais pontos que precisam evoluir e das prioridades para avançar.</p>
+        <p className="contact-close">Não se trata de trabalhar mais. Trata-se de conduzir melhor o seu negócio.</p>
+
+        <a className="button-primary" href={whatsapp} target="_blank" rel="noopener noreferrer">QUERO SOLICITAR MEU DIAGNÓSTICO 360° <span>→</span></a>
         <small>Atendimento individual e orientação estratégica · (31) 98236-9447</small>
       </section>
 

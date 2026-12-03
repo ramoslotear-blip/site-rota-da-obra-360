@@ -218,3 +218,48 @@ a { text-decoration: none; }
 .diagnostic-insight p:last-child {
   margin-bottom: 0;
 }
+/* Chamada comercial do Diagnostico 360 */
+.contact-points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 900px;
+  margin: 35px auto;
+  text-align: left;
+}
+.contact-points > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px;
+  border-top: 3px solid var(--gold);
+  background: #ffffff80;
+}
+.contact-points strong {
+  color: var(--navy);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+.contact-points span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.contact .contact-outcome {
+  margin-bottom: 12px;
+}
+.contact .contact-close {
+  color: var(--navy);
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+@media (max-width: 700px) {
+  .contact-points {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 25px auto;
+  }
+  .contact-points > div {
+    padding: 17px;
+  }
+}
