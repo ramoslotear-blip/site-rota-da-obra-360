@@ -1,4 +1,4 @@
-const whatsapp = "https://wa.me/5531982369447?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Diagn%C3%B3stico%20360%C2%B0%20da%20ROTA%20DA%20OBRA.";
+﻿const whatsapp = "https://wa.me/5531982369447?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Diagn%C3%B3stico%20360%C2%B0%20da%20ROTA%20DA%20OBRA.";
 
 const pilares = [
   {
@@ -49,7 +49,7 @@ export default function Home() {
             construa operações sustentáveis e rentáveis.
           </p>
           <div className="hero-actions">
-            <a className="button-primary" href={whatsapp} target="_blank" rel="noopener noreferrer">QUERO MEU DIAGNÓSTICO 360° <span>→</span></a>
+            <a className="button-primary" href="/diagnostico">QUERO MEU DIAGNÓSTICO 360° <span>→</span></a>
             <a className="button-secondary" href="#metodo">Conheça o método ↓</a>
           </div>
           <div className="hero-note">
@@ -115,7 +115,7 @@ export default function Home() {
 
           <p className="diagnostic-note">A avaliação do empreendedor tem caráter orientativo. Não realiza diagnóstico psicológico ou médico e não substitui avaliação ou acompanhamento de profissional de saúde.</p>
         </div>
-        <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="button-primary">QUERO ENTENDER MEU CENÁRIO <span>→</span></a>
+        <a href="/diagnostico">QUERO ENTENDER MEU CENÁRIO <span>→</span></a>
       </section>
 
       <section className="method section" id="metodo">
@@ -185,7 +185,7 @@ export default function Home() {
         <p className="contact-outcome">Ao final, você terá uma visão mais clara dos principais pontos que precisam evoluir e das prioridades para avançar.</p>
         <p className="contact-close">Não se trata de trabalhar mais. Trata-se de conduzir melhor o seu negócio.</p>
 
-        <a className="button-primary" href={whatsapp} target="_blank" rel="noopener noreferrer">QUERO SOLICITAR MEU DIAGNÓSTICO 360° <span>→</span></a>
+        <a className="button-primary" href="/diagnostico">QUERO SOLICITAR MEU DIAGNÓSTICO 360° <span>→</span></a>
         <small>Atendimento individual e orientação estratégica · (31) 98236-9447</small>
       </section>
 
@@ -199,3 +199,5 @@ export default function Home() {
     </main>
   );
 }
+
+
