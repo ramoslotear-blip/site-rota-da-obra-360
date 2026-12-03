@@ -1,4 +1,4 @@
-﻿const whatsapp = "https://wa.me/5531982369447?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Diagn%C3%B3stico%20360%C2%B0%20da%20ROTA%20DA%20OBRA.";
+const whatsapp = "https://wa.me/5531982369447?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Diagn%C3%B3stico%20360%C2%B0%20da%20ROTA%20DA%20OBRA.";
 
 const pilares = [
   {
@@ -89,16 +89,33 @@ export default function Home() {
       <section className="diagnostic-band" id="diagnostico">
         <div>
           <span className="eyebrow">DIAGNÓSTICO 360°</span>
-          <h2>Antes de acelerar, precisamos entender <em>onde você está.</em></h2>
-          <p>Uma avaliação estruturada para enxergar o negócio por inteiro. Não basta olhar somente para a obra: precisamos compreender também quem toma as decisões e em quais condições conduz a empresa.</p>
+          <h2>Uma obra pode revelar problemas. Mas a origem deles pode estar <em>na gestão do negócio.</em></h2>
+          <p>Antes de propor soluções, precisamos compreender o cenário completo. Uma empresa não depende apenas da execução: seus resultados também são influenciados pela organização, pelos processos e pelas condições de quem toma as decisões.</p>
+
           <div className="diagnostic-areas">
-            <article><strong>01 · EMPRESA</strong><span>Estrutura, objetivos, organização, finanças e capacidade de gestão.</span></article>
-            <article><strong>02 · OPERAÇÃO</strong><span>Orçamentos, contratos, planejamento, equipes, compras, prazos e controles.</span></article>
-            <article><strong>03 · EMPREENDEDOR</strong><span>Sobrecarga, clareza nas decisões, organização pessoal, pressão e bem-estar emocional.</span></article>
+            <article>
+              <strong>01 · EMPRESA</strong>
+              <span>Organização administrativa, objetivos, finanças, estrutura de custos, capacidade de gestão e rentabilidade do negócio.</span>
+            </article>
+            <article>
+              <strong>02 · OPERAÇÃO</strong>
+              <span>Orçamentos, precificação, contratos, planejamento, compras, equipes, prazos, produtividade e controle dos resultados das obras.</span>
+            </article>
+            <article>
+              <strong>03 · EMPREENDEDOR</strong>
+              <span>Sobrecarga, pressão, organização pessoal, clareza nas decisões, concentração de responsabilidades e bem-estar emocional.</span>
+            </article>
           </div>
-          <p className="diagnostic-note">A avaliação do empreendedor tem caráter orientativo e não substitui avaliação ou acompanhamento de profissional de saúde.</p>
+
+          <div className="diagnostic-insight">
+            <strong>POR QUE AVALIAR AS TRÊS DIMENSÕES?</strong>
+            <p>Uma gestão pode parecer organizada no papel, mas um empreendedor constantemente sobrecarregado pode ter dificuldades para decidir, planejar e acompanhar o negócio. Da mesma forma, alguém preparado pode encontrar limites em uma empresa sem processos, controles ou rentabilidade.</p>
+            <p>Por isso, o Diagnóstico 360° busca identificar onde estão os pontos fortes, as fragilidades e as prioridades de evolução.</p>
+          </div>
+
+          <p className="diagnostic-note">A avaliação do empreendedor tem caráter orientativo. Não realiza diagnóstico psicológico ou médico e não substitui avaliação ou acompanhamento de profissional de saúde.</p>
         </div>
-        <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="button-primary">SOLICITAR MEU DIAGNÓSTICO <span>→</span></a>
+        <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="button-primary">QUERO ENTENDER MEU CENÁRIO <span>→</span></a>
       </section>
 
       <section className="method section" id="metodo">

@@ -1,4 +1,4 @@
-﻿@import "tailwindcss";
+@import "tailwindcss";
 
 :root {
   --navy: #101f32;
@@ -196,4 +196,25 @@ a { text-decoration: none; }
   .diagnostic-areas article { padding: 17px; }
   .contact { padding: 75px 6%; }
   .contact .button-primary { width: 100%; }
+}
+
+/* Diagnóstico 360 - aprofundamento das tres dimensoes */
+.diagnostic-insight {
+  margin-top: 24px;
+  padding: 22px;
+  border-left: 3px solid var(--gold);
+  background: #ffffff0d;
+}
+.diagnostic-insight strong {
+  display: block;
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+.diagnostic-insight p {
+  margin-bottom: 10px;
+}
+.diagnostic-insight p:last-child {
+  margin-bottom: 0;
 }
