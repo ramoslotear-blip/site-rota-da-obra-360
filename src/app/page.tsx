@@ -156,8 +156,9 @@ export default function Home() {
         <div>
           <span className="eyebrow">ENGENHEIRO CIVIL · SIDNEI OLIVEIRA</span>
           <h2>Vivência prática na construção. <em>Visão de gestão de negócio.</em></h2>
-          <p>Minha trajetória na construção civil começou na prática, passando por diferentes etapas e atividades da obra. Essa vivência, somada à formação em Engenharia Civil, sustenta uma abordagem que conecta execução, planejamento, controle e resultado.</p>
-          <p>O propósito é ajudar profissionais da construção a enxergar a obra além do canteiro: como uma operação que precisa ser planejada, administrada e financeiramente acompanhada.</p>
+          <p>Minha trajetória na construção civil começou na prática, com a mão na massa e a vivência direta de diferentes etapas e atividades da obra. Essa experiência, somada à minha formação em Engenharia Civil, PNL e Gestão Executiva, fundamenta uma abordagem que integra conhecimento técnico, comportamento, planejamento, controle e resultados.</p>
+          <p>Meu propósito é ajudar engenheiros, empreiteiros e empresários da construção civil a enxergar a obra além do canteiro: como um negócio que exige planejamento, organização, gestão eficiente e acompanhamento financeiro.</p>
+          <p>Acredito que construir bem é fundamental. Mas transformar essa capacidade em uma operação organizada, sustentável e lucrativa é o que permite crescer com segurança e consistência.</p>
         </div>
       </section>
 
